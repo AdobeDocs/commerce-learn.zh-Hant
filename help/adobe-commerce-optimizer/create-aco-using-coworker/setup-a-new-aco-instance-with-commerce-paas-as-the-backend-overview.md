@@ -60,7 +60,7 @@ ht-degree: 0%
 
 觀看系列以取得完整逐步解說，或重新造訪程式特定部分的個別影片。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509001?captions=chi_hant&learn=on)
 
 ## 相關影片
 
