@@ -9,7 +9,7 @@ topic: Commerce
 role: Admin, User
 level: Intermediate
 doc-type: Technical Video
-duration: 125
+duration: 127
 last-substantial-update: 2026-12-03
 jira: KT-23186
 product_v2:
@@ -38,9 +38,9 @@ topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
 TQID: https://experienceleague.adobe.com/yp3ADDK6rjzUsJkskv7-HpjMg5b9u2lumwasdozqw-Y
-source-git-commit: ad78f02569334535328e461058865f03022879aa
+source-git-commit: 3761e4759c611b08e7b6077cd767f667fddbb67b
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '187'
 ht-degree: 0%
 ---
 # 具有Commerce PaaS後端的Commerce Optimizer：概觀
@@ -60,5 +60,8 @@ ht-degree: 0%
 
 觀看系列以取得完整逐步解說，或重新造訪程式特定部分的個別影片。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509001?captions=chi_hant&learn=on)
 
+## 相關影片
+
+* [具有PaaS的Commerce Optimizer網站必備條件](./setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
