@@ -43,4 +43,4 @@ ht-degree: 0%
 
 ## 其他資源
 
-若要深入瞭解購物者MCP伺服器，請參閱[購物者MCP伺服器指南](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview)。
+若要深入瞭解購物者MCP伺服器，請參閱[購物者MCP伺服器指南](https://experienceleague.adobe.com/zh-hant/docs/commerce/shopper-mcp/overview)。
