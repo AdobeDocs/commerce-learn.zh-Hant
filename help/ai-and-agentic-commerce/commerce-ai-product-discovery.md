@@ -63,4 +63,4 @@ ht-degree: 0%
 
 ## 其他資源
 
-若要進一步瞭解如何改善AI代理程式如何存取、瞭解產品並將其比對到購物者意圖，請參閱[AI產品探索指南](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)。
+若要進一步瞭解如何改善AI代理程式如何存取、瞭解產品並將其比對到購物者意圖，請參閱[AI產品探索指南](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/ai-product-discovery/guide-overview)。
