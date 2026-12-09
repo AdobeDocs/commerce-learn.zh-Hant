@@ -4,9 +4,9 @@ user-guide-description: 透過影片和教學課程了解 Adobe Commerce 和 Mag
 breadcrumb-title: 影片和教學課程
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: 3761e4759c611b08e7b6077cd767f667fddbb67b
+source-git-commit: c60c6c9fe2a435be26007e4903ee1d400c20ed0b
 workflow-type: tm+mt
-source-wordcount: '1153'
+source-wordcount: '1160'
 ht-degree: 2%
 ---
 
@@ -47,6 +47,7 @@ ht-degree: 2%
   + [建立您的第一個Adobe Commerce Optimizer執行個體](../adobe-commerce-optimizer/create-first-instance.md)
   + [具有Commerce PaaS後端的Commerce Optimizer：概觀](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [具有PaaS的Commerce Optimizer網站必備條件](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
+  + [Commerce Optimizer與PaaS的連線詳細資料](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
   + [管理Adobe Commerce Optimizer執行個體](../adobe-commerce-optimizer/managing-instances.md)
   + [擷取範例資料](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [使用GraphQL的第一個查詢](../adobe-commerce-optimizer/first-query.md)
