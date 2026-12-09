@@ -16,9 +16,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: bd84d6fbf7f409e9e02b6e3a343d9fd7d7b7d101
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '419'
 ht-degree: 0%
 ---
 
@@ -57,3 +57,7 @@ Adobe Brand Visibility與Adobe Commerce Optimizer之間的整合為跨協力廠�
 * 將豐富的產品內容同步回Salesforce Commerce Cloud並檢視更新的店面體驗
 
 >[!VIDEO](https://video.tv.adobe.com/v/3509183)
+
+## 其他資源
+
+若要深入瞭解如何將商務目錄連結至Adobe Brand Visibility，請參閱[將商務目錄與Adobe Brand Visibility整合](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)。
