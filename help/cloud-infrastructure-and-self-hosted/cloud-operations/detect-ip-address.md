@@ -50,7 +50,7 @@ ht-degree: 0%
 
 * 瞭解如何在Adobe Commerce Cloud中找出任何環境的IP位址。
 
->[!VIDEO](https://video.tv.adobe.com/v/3457493?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510225?captions=chi_hant&learn=on)
 
 ## 取得IP位址的命令
 
