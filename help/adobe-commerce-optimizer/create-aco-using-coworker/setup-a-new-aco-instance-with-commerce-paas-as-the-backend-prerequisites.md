@@ -36,7 +36,7 @@ ht-degree: 0%
 
 此工作階段只會檢查先決條件。 下一個課程涵蓋收集連線詳細資料。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509223)
+>[!VIDEO](https://video.tv.adobe.com/v/3509232?captions=chi_hant)
 
 ## 相關影片
 

@@ -61,7 +61,7 @@ ht-degree: 0%
 
 此工作階段只會收集連線詳細資料。 讓這些值可用於系列中稍後的設定工作。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510344)
+>[!VIDEO](https://video.tv.adobe.com/v/3510353?captions=chi_hant)
 
 ## 相關影片
 
