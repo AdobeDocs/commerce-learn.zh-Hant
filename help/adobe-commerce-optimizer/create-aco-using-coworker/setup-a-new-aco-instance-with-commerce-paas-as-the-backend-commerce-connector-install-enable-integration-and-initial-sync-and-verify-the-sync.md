@@ -65,4 +65,4 @@ ht-degree: 0%
 
 安裝聯結器並驗證目錄同步後，請返回Co-worker以進行實作的下一個步驟。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510539?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510548?captions=chi_hant&learn=on)
